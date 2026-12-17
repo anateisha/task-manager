@@ -1,0 +1,17 @@
+# Пароли и настройки
+.env
+.env.*
+
+# Зависимости Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Временные файлы
+*.log
+
+# Экспорт базы данных
+tasks_export.csv
